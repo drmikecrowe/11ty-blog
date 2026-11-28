@@ -136,7 +136,7 @@ Here's what kind of defects they were:
   <div>Drift from the plan</div><div><div class="se-bar" style="width:40%"></div></div><div>4</div>
   <div>Security</div><div><div class="se-bar" style="width:30%"></div></div><div>3</div>
   <div>Test gap</div><div><div class="se-bar" style="width:20%"></div></div><div>2</div>
-  <div>Other</div><div><div class="se-bar" style="width:10%"></div></div><div>3</div>
+  <div>Other</div><div><div class="se-bar" style="width:30%"></div></div><div>3</div>
 </div>
 
 A few of them, in plain words:
