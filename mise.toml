@@ -1,6 +1,7 @@
 [tools]
 python = "3.13"
 uv = "latest"
+"github:sass/dart-sass" = { version = "latest", asset_pattern = "dart-sass-*-linux-x64.tar.gz" }
 
 [env]
 _.python.venv = ".venv" # relative to this file's directory
